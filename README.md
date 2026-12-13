@@ -42,6 +42,20 @@ python main.py
 
 访问 `http://127.0.0.1:8000`。
 
+## Pilo 记忆点击演示
+
+演示脚本会自动创建隔离数据库、临时账号和本地服务，不会写入正式账号。运行结束后自动清理测试数据，并在 `output/playwright/` 生成报告和截图。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\output\playwright\run_pilo_memory_demo.ps1
+```
+
+无界面运行：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\output\playwright\run_pilo_memory_demo.ps1 -Headless -StepDelayMs 100
+```
+
 ## 数据存储
 
 导入的数据集与测试临时文件默认保存到：

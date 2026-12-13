@@ -6,7 +6,12 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
-output/
+output/*
+!output/playwright/
+output/playwright/*
+!output/playwright/*.mjs
+!output/playwright/*.ps1
+!output/playwright/*.py
 work/
 temp/
 *.db
