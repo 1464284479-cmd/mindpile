@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">MindPile login key visual</title>
+  <desc id="desc">A dimensional personal memory workspace with practice, research, data, and evidence modules.</desc>
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".34" r=".74">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".46" stop-color="#edf6fb"/>
+      <stop offset="1" stop-color="#dcecf5"/>
+    </radialGradient>
+    <linearGradient id="window" x1="0" y1="0" x2=".88" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#e8f3f8" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="blueCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#83b4d9"/>
+      <stop offset="1" stop-color="#3977d4"/>
+    </linearGradient>
+    <linearGradient id="limeCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ff79"/>
+      <stop offset="1" stop-color="#b9e924"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#a7d5ee" stop-opacity=".25"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="34" stdDeviation="34" flood-color="#395e73" flood-opacity=".18"/>
+    </filter>
+    <filter id="floatShadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#3b708e" flood-opacity=".2"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" rx="56" fill="url(#bg)"/>
+  <circle cx="180" cy="208" r="330" fill="#ffffff" opacity=".52"/>
+  <circle cx="1430" cy="720" r="420" fill="#b8ddec" opacity=".22"/>
+
+  <g opacity=".42" stroke="#89acc0">
+    <path d="M170 826 C390 720 596 705 800 742 C1032 784 1193 741 1432 643" fill="none" stroke-width="2" stroke-dasharray="3 14"/>
+    <path d="M126 330 C334 392 421 459 528 547" fill="none" stroke-width="2"/>
+    <path d="M1117 260 C1281 271 1406 333 1482 474" fill="none" stroke-width="2" stroke-dasharray="3 11"/>
+  </g>
+
+  <g fill="#9fc6dc">
+    <circle cx="323" cy="383" r="15"/>
+    <circle cx="455" cy="489" r="9"/>
+    <circle cx="1261" cy="299" r="13"/>
+    <circle cx="1405" cy="443" r="7"/>
+    <circle cx="1205" cy="719" r="11"/>
+    <circle cx="248" cy="741" r="8"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="1261" cy="299" r="6" fill="#ffffff"/>
+    <circle cx="455" cy="489" r="5" fill="#DDFE29"/>
+    <circle cx="1205" cy="719" r="5" fill="#DDFE29"/>
+  </g>
+
+  <ellipse cx="800" cy="857" rx="520" ry="88" fill="#406e86" opacity=".14"/>
+  <path d="M236 820 C390 763 566 790 800 792 C1064 795 1208 757 1364 822 C1234 902 1050 927 800 927 C552 927 372 903 236 820Z" fill="#dbeaf2"/>
+  <path d="M268 818 C458 771 596 806 800 806 C1020 806 1173 770 1330 823" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" opacity=".8"/>
+
+  <g filter="url(#softShadow)">
+    <rect x="288" y="222" width="1024" height="603" rx="58" fill="url(#window)" stroke="url(#glassEdge)" stroke-width="4"/>
+    <rect x="304" y="238" width="992" height="571" rx="47" fill="none" stroke="#ffffff" stroke-width="3" opacity=".75"/>
+  </g>
+
+  <g>
+    <rect x="335" y="263" width="930" height="61" rx="28" fill="#f8fbfc" opacity=".9"/>
+    <g transform="translate(362 276)">
+      <rect width="34" height="34" rx="11" fill="#111415"/>
+      <path d="M8 24V11L17 20L24 9" fill="none" stroke="#DDFE29" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="413" y="303" fill="#111415" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">MindPile</text>
+    <text x="847" y="301" fill="#5f727b" font-family="Microsoft YaHei, sans-serif" font-size="17">行动台</text>
+    <text x="949" y="301" fill="#5f727b" font-family="Microsoft YaHei, sans-serif" font-size="17">实战陪练</text>
+    <text x="1071" y="301" fill="#5f727b" font-family="Microsoft YaHei, sans-serif" font-size="17">研究助手</text>
+    <circle cx="1212" cy="293" r="15" fill="#273a45"/>
+    <circle cx="1212" cy="289" r="5" fill="#e7f2f7"/>
+    <path d="M1202 303 C1207 295 1218 295 1223 303" fill="#e7f2f7"/>
+  </g>
+
+  <text x="800" y="414" text-anchor="middle" fill="#111415" font-family="Segoe UI Variable, Segoe UI, Microsoft YaHei, sans-serif" font-size="98" font-weight="780" letter-spacing="-7">MindPile</text>
+  <text x="800" y="470" text-anchor="middle" fill="#283c47" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="30" font-weight="600">真实任务演练与个人记忆工作台</text>
+  <text x="800" y="510" text-anchor="middle" fill="#71858e" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19">每一次行动，都成为下一条记忆。</text>
+
+  <g filter="url(#floatShadow)">
+    <rect x="378" y="554" width="260" height="180" rx="30" fill="#ffffff" opacity=".94"/>
+    <text x="408" y="593" fill="#263a45" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700">实战陪练</text>
+    <path d="M416 683 L477 683 L534 648 L579 670" fill="none" stroke="#82AED5" stroke-width="6" stroke-linecap="round"/>
+    <g transform="translate(420 615)">
+      <circle cx="0" cy="32" r="21" fill="#edf6fb"/><circle cx="49" cy="10" r="13" fill="#9dc8e2"/>
+      <circle cx="96" cy="31" r="19" fill="#d7e9f4"/><circle cx="145" cy="12" r="11" fill="#DDFE29"/>
+      <path d="M0 32 L49 10 L96 31 L145 12" fill="none" stroke="#3b7093" stroke-width="3"/>
+    </g>
+  </g>
+
+  <g filter="url(#floatShadow)">
+    <rect x="670" y="554" width="260" height="180" rx="30" fill="url(#blueCard)"/>
+    <circle cx="730" cy="617" r="36" fill="#ffffff" opacity=".18"/>
+    <path d="M710 635 C725 605 738 593 753 578" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+    <text x="785" y="611" fill="#ffffff" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700">研究助手</text>
+    <rect x="708" y="663" width="182" height="11" rx="5.5" fill="#ffffff" opacity=".26"/>
+    <rect x="708" y="687" width="139" height="11" rx="5.5" fill="#ffffff" opacity=".46"/>
+  </g>
+
+  <g filter="url(#floatShadow)">
+    <rect x="962" y="554" width="260" height="180" rx="30" fill="#ffffff" opacity=".94"/>
+    <text x="992" y="593" fill="#263a45" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700">数据画布</text>
+    <g transform="translate(994 620)">
+      <rect x="0" y="45" width="26" height="55" rx="8" fill="#87b4d1"/>
+      <rect x="40" y="18" width="26" height="82" rx="8" fill="#3f77cf"/>
+      <rect x="80" y="35" width="26" height="65" rx="8" fill="#a6cde1"/>
+      <rect x="120" y="3" width="26" height="97" rx="8" fill="url(#limeCard)"/>
+      <path d="M4 34 C44 19 93 37 151 -6" fill="none" stroke="#203641" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g filter="url(#floatShadow)">
+    <rect x="198" y="154" width="278" height="118" rx="28" fill="#ffffff" opacity=".95"/>
+    <circle cx="244" cy="212" r="25" fill="#edf6fb"/>
+    <path d="M235 211 C239 204 249 204 253 211 M244 224V215" stroke="#3b769d" stroke-width="5" stroke-linecap="round"/>
+    <text x="286" y="204" fill="#263a45" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="700">记忆检索</text>
+    <text x="286" y="235" fill="#72858e" font-family="Microsoft YaHei, sans-serif" font-size="16">按个人能力推送下一步</text>
+  </g>
+
+  <g filter="url(#floatShadow)">
+    <rect x="1139" y="174" width="234" height="132" rx="28" fill="#ffffff" opacity=".95"/>
+    <text x="1172" y="215" fill="#263a45" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="700">证据局</text>
+    <path d="M1180 235 L1196 251 L1231 216" fill="none" stroke="#DDFE29" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1172" y="277" fill="#72858e" font-family="Microsoft YaHei, sans-serif" font-size="15">关键线索已建立</text>
+  </g>
+
+  <g transform="translate(257 737) rotate(-9)" filter="url(#floatShadow)">
+    <rect width="98" height="128" rx="18" fill="#ffffff"/>
+    <rect x="18" y="27" width="62" height="8" rx="4" fill="#9bc8df"/>
+    <rect x="18" y="48" width="48" height="7" rx="3.5" fill="#d5e5ed"/>
+    <rect x="18" y="67" width="58" height="7" rx="3.5" fill="#d5e5ed"/>
+    <circle cx="49" cy="100" r="12" fill="#DDFE29"/>
+  </g>
+
+  <g transform="translate(1268 722) rotate(8)" filter="url(#floatShadow)">
+    <rect width="108" height="138" rx="20" fill="#ffffff"/>
+    <circle cx="54" cy="49" r="26" fill="#eef8fc" stroke="#83b4d9" stroke-width="4"/>
+    <path d="M42 52 L51 61 L69 39" fill="none" stroke="#3f77cf" stroke-width="5" stroke-linecap="round"/>
+    <rect x="22" y="89" width="64" height="9" rx="4.5" fill="#9fc6da"/>
+    <rect x="22" y="108" width="45" height="8" rx="4" fill="#d5e5ed"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="520" viewBox="0 0 1800 520" role="img" aria-labelledby="title desc">
+  <title id="title">MindPile horizontal logo</title>
+  <desc id="desc">MindPile memory stack icon with Chinese product descriptor.</desc>
+  <defs>
+    <linearGradient id="backCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#96bed7"/>
+      <stop offset=".52" stop-color="#527994"/>
+      <stop offset="1" stop-color="#213643"/>
+    </linearGradient>
+    <linearGradient id="midCard" x1="0" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#e8f6ff"/>
+      <stop offset=".58" stop-color="#a9ccdf"/>
+      <stop offset="1" stop-color="#5e849d"/>
+    </linearGradient>
+    <linearGradient id="frontCard" x1=".08" y1="0" x2=".92" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".52" stop-color="#f2f8fa"/>
+      <stop offset="1" stop-color="#c4d9e4"/>
+    </linearGradient>
+    <linearGradient id="mGradient" x1="0" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#203441"/>
+      <stop offset=".58" stop-color="#101719"/>
+      <stop offset="1" stop-color="#2e4d61"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="25" stdDeviation="20" flood-color="#18313c" flood-opacity=".24"/>
+    </filter>
+  </defs>
+
+  <g transform="translate(30 28) scale(.455)" filter="url(#shadow)">
+    <ellipse cx="512" cy="860" rx="300" ry="54" fill="#18313c" opacity=".14"/>
+    <g transform="rotate(-8 512 512)">
+      <rect x="230" y="300" width="580" height="455" rx="122" fill="url(#backCard)"/>
+      <rect x="246" y="313" width="548" height="418" rx="111" fill="none" stroke="#ffffff" stroke-opacity=".32" stroke-width="3"/>
+    </g>
+    <g transform="rotate(-3.5 512 512)">
+      <rect x="210" y="274" width="610" height="470" rx="126" fill="url(#midCard)"/>
+      <rect x="229" y="291" width="572" height="430" rx="112" fill="none" stroke="#ffffff" stroke-opacity=".58" stroke-width="4"/>
+    </g>
+    <g transform="rotate(1.5 512 491)">
+      <rect x="210" y="250" width="604" height="482" rx="126" fill="url(#frontCard)"/>
+      <rect x="225" y="265" width="574" height="449" rx="115" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="4"/>
+      <path d="M250 313 C377 257 663 255 776 318 L775 380 C643 333 381 335 249 386Z" fill="#ffffff" opacity=".34"/>
+      <path d="M325 620 L325 391 Q325 347 365 373 L473 493 L512 386 Q522 359 544 382 L638 493 L667 438"
+            fill="none" stroke="url(#mGradient)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="664" cy="439" r="15" fill="#ddfe29"/>
+      <path d="M679 424 C715 391 735 354 744 315" fill="none" stroke="#31546a" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 18"/>
+      <circle cx="746" cy="312" r="16" fill="#31546a"/>
+      <circle cx="746" cy="312" r="7" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <text x="526" y="246" fill="#111415" font-family="Segoe UI Variable, Segoe UI, Microsoft YaHei, sans-serif" font-size="118" font-weight="760" letter-spacing="-8">MindPile</text>
+  <text x="534" y="323" fill="#50616a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="33" font-weight="520" letter-spacing="2">个人记忆智能工作台</text>
+  <path d="M536 370 L1024 370" stroke="#82AED5" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="1039" cy="370" r="9" fill="#DDFE29"/>
+</svg>

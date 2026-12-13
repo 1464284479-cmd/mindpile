@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#EDF0EF">
+  <meta name="description" content="Pilo 陪护、记忆驱动练习、数据画布、任务便签与研究助手组成的个人记忆工作台。">
+  <title>MindPile · 真实任务训练与成果工作台</title>
+  <link rel="icon" href="/static/brand/mindpile-logo-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css?v=20261210-pilo-threads1">
+  <script src="/static/chart.umd.min.js" defer></script>
+  <script src="/static/app.js?v=20261210-pilo-threads1" defer></script>
+</head>
+<body class="landing-active">
+  <section class="landing" id="landing" aria-labelledby="landingTitle">
+    <div class="landing__ambient" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+    <header class="landing__nav">
+      <div class="landing__brand">
+        <span class="landing__mark" aria-hidden="true"><img src="/static/brand/mindpile-logo-icon.svg" alt=""></span>
+        <span><strong>MindPile</strong><small data-zh="真实任务训练与成果工作台" data-en="Practice, review, and keep the outcome">真实任务训练与成果工作台</small></span>
+      </div>
+      <nav class="landing__navlinks" id="landingNavLinks" aria-label="Product areas">
+        <span class="landing__nav-indicator" aria-hidden="true"></span>
+        <button type="button" data-landing-view="today" data-zh="工作总览" data-en="Workspace">工作总览</button>
+        <button type="button" data-landing-view="memory" data-zh="记忆库" data-en="Memory">记忆库</button>
+        <button type="button" data-landing-view="practice" data-zh="练习室" data-en="Practice">练习室</button>
+        <button type="button" data-landing-view="data" data-zh="数据画布" data-en="Data">数据画布</button>
+        <button type="button" data-landing-view="research" data-zh="研究助手" data-en="Research">研究助手</button>
+        <button type="button" data-landing-view="plan" data-zh="任务便签" data-en="Task Notes">任务便签</button>
+      </nav>
+      <div class="landing__nav-actions">
+        <button class="landing__language" id="landingLanguageButton" type="button" aria-label="Switch language">EN</button>
+        <button class="landing__enter-small" type="button" data-landing-view="today" data-zh="进入工作台" data-en="Open workspace">进入工作台</button>
+      </div>
+    </header>
+
+    <main class="landing__hero">
+      <p class="landing__eyebrow" data-zh="真实任务训练与成果工作台" data-en="Real-task training and outcome workspace">真实任务训练与成果工作台</p>
+      <h1 class="landing__title" id="landingTitle">
+        <span class="landing__depth" id="landingDepthText" data-text="MindPile">
+          <span class="landing__depth-face">MindPile</span>
+        </span>
+      </h1>
+      <p class="landing__tagline" data-zh="每一次练习，都算数。" data-en="Every practice leaves something useful.">每一次练习，都算数。</p>
+      <div class="landing__actions">
+        <button class="landing__button landing__button--primary" type="button" data-landing-view="today">
+          <span data-zh="免登录体验" data-en="Try as a guest">免登录体验</span><i aria-hidden="true">↗</i>
+        </button>
+        <button class="landing__button landing__button--secondary" type="button" data-landing-view="assets">
+          <span data-zh="载入我的成果" data-en="Open my outcomes">载入我的成果</span>
+        </button>
+      </div>
+
+      <div class="landing__showcase" id="landingShowcase" aria-label="MindPile interface preview">
+        <article class="landing__preview landing__preview--today" role="button" tabindex="0" data-landing-card="today" data-position="left" aria-label="工作总览预览">
+          <div class="landing__preview-head">
+            <span><i></i><span data-zh="工作总览" data-en="Workspace">工作总览</span></span>
+            <small>11 / 29</small>
+          </div>
+          <div class="landing__today-preview">
+            <div class="landing__today-ring"><strong>42%</strong><span data-zh="行动节奏" data-en="Action pace">行动节奏</span></div>
+            <div class="landing__today-steps">
+              <span><i class="is-done"></i><b data-zh="行动" data-en="Action">行动</b><em>1 / 1</em></span>
+              <span><i></i><b data-zh="成果" data-en="Output">成果</b><em>0 / 1</em></span>
+              <span><i></i><b data-zh="跟进" data-en="Follow-up">跟进</b><em>0 / 1</em></span>
+            </div>
+          </div>
+          <div class="landing__preview-bars"><i></i><i></i><i></i><i></i><i></i><i class="is-key"></i></div>
+          <span class="landing__card-enter" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="landing__preview landing__preview--practice" role="button" tabindex="0" data-landing-card="practice" data-position="center" aria-pressed="true" aria-label="练习室预览">
+          <div class="landing__mini-nav">
+            <span><i></i>MindPile</span>
+            <span data-zh="工作总览　练习室　数据画布　研究助手　任务便签" data-en="Workspace  Practice  Data  Research  Tasks">工作总览　练习室　数据画布　研究助手　任务便签</span>
+          </div>
+          <div class="landing__mini-body">
+            <div class="landing__mini-head">
+              <span data-zh="技术面试 · 压力追问" data-en="Technical interview · Stress follow-up">技术面试 · 压力追问</span>
+              <b>00:15</b>
+            </div>
+            <h2 data-zh="上线前你会做哪些稳定性检查？" data-en="Which reliability checks would you run before launch?">上线前你会做哪些稳定性检查？</h2>
+            <div class="landing__answer-lines"><i></i><i></i><i></i></div>
+            <div class="landing__voice"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><em data-zh="正在记录回答" data-en="Recording answer">正在记录回答</em></div>
+            <div class="landing__s-chip">S<small>LEVEL</small></div>
+          </div>
+          <span class="landing__card-enter" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="landing__preview landing__preview--data" role="button" tabindex="0" data-landing-card="data" data-position="right" aria-label="数据画布预览">
+          <div class="landing__preview-head">
+            <span><i></i><span data-zh="数据画布" data-en="Data canvas">数据画布</span></span>
+            <small>602 / 1,284</small>
+          </div>
+          <div class="landing__data-query" data-zh="比较渠道转化率" data-en="Compare conversion">比较渠道转化率</div>
+          <div class="landing__data-bars"><i></i><i></i><i></i><i></i><i></i><i class="is-alert"></i></div>
+          <div class="landing__data-foot"><span data-zh="中位数 4.2%" data-en="Median 4.2%">中位数 4.2%</span><b>95% CI</b></div>
+          <span class="landing__card-enter" aria-hidden="true">↗</span>
+        </article>
+
+        <div class="landing__card-dots" id="landingCardDots" aria-label="预览切换">
+        <button type="button" data-landing-dot="0" aria-label="查看工作总览"></button>
+          <button type="button" data-landing-dot="1" aria-label="查看练习室" class="is-active"></button>
+          <button type="button" data-landing-dot="2" aria-label="查看数据画布"></button>
+        </div>
+        <button class="landing__card-pause" id="landingCarouselPause" type="button" aria-pressed="false" aria-label="暂停预览轮播">
+          <svg aria-hidden="true"><use href="#icon-pause"></use></svg>
+        </button>
+      </div>
+    </main>
+    <footer class="landing__footer">
+      <span data-zh="练 · 查 · 推 · 存" data-en="PRACTICE · CHECK · ACT · KEEP">练 · 查 · 推 · 存</span>
+      <span data-zh="真实任务，从这里开始" data-en="Start with a real task">真实任务，从这里开始</span>
+    </footer>
+  </section>
+
+  <a class="skip-link" href="#appMain" data-zh="跳到主要内容" data-en="Skip to main content">跳到主要内容</a>
+  <div class="mesh" aria-hidden="true">
+    <span class="mesh__bubble mesh__bubble--blue"></span>
+    <span class="mesh__bubble mesh__bubble--peach"></span>
+    <span class="mesh__bubble mesh__bubble--lavender"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <button class="brand" type="button" data-view-target="today" aria-label="MindPile">
+        <span class="brand__mark" aria-hidden="true"><img src="/static/brand/mindpile-logo-icon.svg" alt=""></span>
+        <span class="brand__copy">
+          <strong>MindPile</strong>
+          <small data-zh="真实任务复盘与成果工作台" data-en="Task review and evidence workspace">真实任务复盘与成果工作台</small>
+        </span>
+      </button>
+      <nav class="main-nav" role="tablist" aria-label="Primary">
+        <button class="main-nav__item is-active" type="button" role="tab" aria-selected="true" data-view-target="today">
+          <span data-zh="工作总览" data-en="Workspace">工作总览</span>
+        </button>
+        <button class="main-nav__item" type="button" role="tab" aria-selected="false" data-view-target="memory">
+          <span data-zh="记忆库" data-en="Memory">记忆库</span>
+        </button>
+        <button class="main-nav__item" type="button" role="tab" aria-selected="false" data-view-target="practice">
+          <span data-zh="练习室" data-en="Practice">练习室</span>
+        </button>
+        <button class="main-nav__item" type="button" role="tab" aria-selected="false" data-view-target="data">
+          <span data-zh="数据画布" data-en="Data">数据画布</span>
+        </button>
+        <button class="main-nav__item" type="button" role="tab" aria-selected="false" data-view-target="research">
+          <span data-zh="研究助手" data-en="Research">研究助手</span>
+        </button>
+        <button class="main-nav__item" type="button" role="tab" aria-selected="false" data-view-target="plan">
+          <span data-zh="任务便签" data-en="Task Notes">任务便签</span>
+        </button>
+      </nav>
+      <div class="topbar__actions">
+        <button class="nav-icon" id="languageButton" type="button" aria-label="Switch language">EN</button>
+        <button class="account-pill" id="accountButton" type="button" aria-haspopup="menu" aria-expanded="false">
+          <span class="account-avatar" id="accountAvatar">G</span><b id="accountLabel" data-zh="游客" data-en="Guest">游客</b>
+        </button>
+        <div class="account-menu" id="accountMenu" role="menu" hidden>
+          <div class="account-menu__head">
+            <span id="accountMenuId">MP-GUEST</span>
+            <strong id="accountMenuName">游客</strong>
+          </div>
+          <button type="button" role="menuitem" data-account-profile>
+            <svg aria-hidden="true"><use href="#icon-spark"></use></svg>
+            <span data-zh="记忆与偏好" data-en="Memory & preferences">记忆与偏好</span>
+          </button>
+          <button type="button" role="menuitem" data-account-logout>
+            <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+            <span data-zh="退出账号" data-en="Sign out">退出账号</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="ambient-status" id="ambientStatus" role="status" aria-live="polite">
+    <span class="ambient-status__dot"></span>
+    <span id="ambientStatusText" data-zh="准备就绪" data-en="Ready">准备就绪</span>
+  </div>
+
+  <main class="app-main" id="appMain" tabindex="-1">
+    <!-- TODAY -->
+    <section class="view is-active" data-view="today" id="view-today" role="tabpanel">
+      <div class="page-head today-page-head reveal" style="--i:0">
+        <div>
+          <p class="eyebrow"><span></span><span data-zh="个人记忆智能工作台" data-en="Personal memory workspace">个人记忆智能工作台</span></p>
+          <h1><span data-zh="工作总览" data-en="Workspace">工作总览</span></h1>
+        </div>
+        <div class="today-date">
+          <span id="dateLabel"></span>
+          <strong id="greetingLabel"></strong>
+        </div>
+      </div>
+
+      <section class="memory-companion-board reveal" style="--i:1" aria-labelledby="memoryCompanionTitle">
+        <div class="memory-chat-panel">
+          <header class="memory-chat-head">
+            <div class="memory-chat-identity">
+              <span class="memory-chat-pet"><img src="/static/brand/pilo-memory-pet.svg" alt=""></span>
+              <div>
+                <span class="kicker">Pilo · <span data-zh="陪护" data-en="Companion">陪护</span></span>
+                <h2 id="memoryCompanionTitle" data-zh="记得你的生活，也陪你练习下一段对话" data-en="Your life stays with you, and so do the next conversations">记得你的生活，也陪你练习下一段对话</h2>
+              </div>
+            </div>
+            <div class="memory-chat-status">
+              <span class="memory-engine-state" id="assistantEngineState"><i></i><span data-zh="本地记忆内核" data-en="Local memory core">本地记忆内核</span></span>
+              <strong id="assistantTokenSaving">0</strong><small data-zh="tokens 已节省" data-en="tokens saved">tokens 已节省</small>
+            </div>
+            <button class="memory-chat-expand" id="expandMemoryCompanionButton" type="button" data-zh="放大" data-en="Expand">放大</button>
+          </header>
+          <div class="memory-chat-log" id="todayAssistantLog" data-assistant-log="today" aria-live="polite"></div>
+          <div class="data-assistant-context" data-assistant-context="today" hidden></div>
+          <div class="memory-quick-row">
+            <button type="button" data-assistant-prompt="你记得我最近在忙什么吗？" data-zh="最近在忙什么" data-en="Recent life">最近在忙什么</button>
+            <button type="button" data-assistant-prompt="我现在有点累，先听我说一会儿。" data-zh="陪我一会儿" data-en="Stay with me">陪我一会儿</button>
+            <button type="button" data-assistant-prompt="根据我的记忆，帮我准备一次重要对话。" data-zh="准备对话" data-en="Prepare a conversation">准备对话</button>
+            <button type="button" data-assistant-prompt="根据我的个人记忆，做一张包含偏好、当前短板和下一步建议的表格。" data-zh="个人建议表" data-en="Personal table">个人建议表</button>
+          </div>
+          <form class="memory-chat-form" data-assistant-form="today">
+            <label class="sr-only" for="todayAssistantInput" data-zh="和 Pilo 聊天" data-en="Talk to Pilo">和 Pilo 聊天</label>
+            <textarea id="todayAssistantInput" data-assistant-input rows="2" placeholder="说说今天发生了什么，或者问我还记得什么。"></textarea>
+            <button type="submit" aria-label="发送">
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </button>
+          </form>
+        </div>
+        <aside class="memory-core-panel">
+          <div class="memory-core-head">
+            <div><span class="kicker" data-zh="个人记忆" data-en="Personal memory">个人记忆</span><strong id="assistantMemoryId">MP-GUEST</strong></div>
+            <button type="button" id="manageMemoryButton" data-zh="管理记忆" data-en="Manage memory">管理记忆</button>
+          </div>
+          <div class="memory-core-stats">
+            <div><strong id="assistantMemoryCount">0</strong><span data-zh="长期记忆" data-en="Long-term">长期记忆</span></div>
+            <div><strong id="assistantConversationCount">0</strong><span data-zh="对话记录" data-en="Messages">对话记录</span></div>
+            <div><strong id="assistantHelpfulCount">0</strong><span data-zh="有效反馈" data-en="Helpful">有效反馈</span></div>
+          </div>
+          <div class="memory-core-capabilities" id="assistantCapabilities"></div>
+          <div class="memory-core-list" id="assistantMemoryList"></div>
+          <p class="memory-core-note" id="assistantCoreNote" data-zh="记忆会随使用和反馈调整权重。" data-en="Memory weights adapt through use and feedback.">记忆会随使用和反馈调整权重。</p>
+        </aside>
+      </section>
+
+      <section class="proactive-board reveal" id="proactiveBoard" style="--i:2" aria-labelledby="proactiveTitle" hidden>
+        <header class="proactive-board__head">
+          <div class="proactive-board__identity">
+            <span class="proactive-board__icon"><svg aria-hidden="true"><use href="#icon-spark"></use></svg></span>
+            <div>
+              <span class="kicker">Pilo</span>
+              <h2 id="proactiveTitle" data-zh="主动洞察" data-en="Proactive insights">主动洞察</h2>
+            </div>
+          </div>
+          <div class="proactive-board__meta">
+            <span id="proactiveMeta"></span>
+            <button id="refreshProactiveButton" type="button" aria-label="重新扫描主动洞察">
+              <svg aria-hidden="true"><use href="#icon-spark"></use></svg>
+            </button>
+          </div>
+        </header>
+        <div class="proactive-grid" id="proactiveGrid"></div>
+      </section>
+
+      <div class="bento today-bento">
+        <article class="glass-card spotlight-card span-7 reveal next-card today-notes-card" style="--i:1">
+          <div class="card-head today-notes-head">
+            <div>
+              <span class="kicker" data-zh="主动建议" data-en="Suggested action">主动建议</span>
+              <h2 data-zh="完成并归档便签" data-en="Finish and archive a note">完成并归档便签</h2>
+            </div>
+            <div class="today-notes-tools">
+              <span class="state-pill state-pill--blue" id="nextActionReason" data-zh="依据最近训练" data-en="Based on recent work">依据最近训练</span>
+              <button class="today-carousel-pause" id="todayCarouselPause" type="button" aria-label="暂停便签轮播" title="暂停便签轮播">
+                <svg aria-hidden="true"><use href="#icon-pause"></use></svg>
+              </button>
+            </div>
+          </div>
+          <p class="sr-only" id="nextActionText" data-zh="完成一次 10 分钟练习，看看你上次卡住的地方是否已经改善。" data-en="Complete a 10-minute practice to see whether your last gap has improved.">完成一次 10 分钟练习，看看你上次卡住的地方是否已经改善。</p>
+
+          <div class="today-note-carousel" id="todayNoteCarousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="工作总览任务便签">
+            <div class="today-note-aura" aria-hidden="true"></div>
+            <div class="today-note-stage" id="todayNoteStage" aria-live="off"></div>
+            <button class="today-carousel-arrow today-carousel-arrow--prev" id="todayNotePrev" type="button" aria-label="查看上一张便签">
+              <svg aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+            </button>
+            <button class="today-carousel-arrow today-carousel-arrow--next" id="todayNoteNext" type="button" aria-label="查看下一张便签">
+              <svg aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+            </button>
+          </div>
+
+          <div class="today-notes-foot">
+            <div class="today-note-dots" id="todayNoteDots" aria-label="便签分页"></div>
+            <div class="today-notes-actions">
+              <span class="today-note-status" id="todayNoteStatus"></span>
+              <button class="btn btn-primary" id="nextActionButton" type="button"><span data-zh="开始这一步" data-en="Start this step">开始这一步</span><svg><use href="#icon-arrow"></use></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card span-5 reveal capability-card" style="--i:2">
+          <div class="card-head">
+            <div>
+              <span class="kicker" data-zh="能力图谱" data-en="Capability graph">能力图谱</span>
+              <h2 data-zh="证据驱动成长" data-en="Evidence-backed growth">证据驱动成长</h2>
+            </div>
+            <span class="state-pill" id="capabilityEvidenceCount">0</span>
+          </div>
+          <div class="capability-map" id="capabilityMap" aria-live="polite"></div>
+          <div class="capability-detail" id="capabilityDetail"></div>
+        </article>
+
+        <article class="glass-card span-5 reveal today-context-card" style="--i:3">
+          <div class="card-head">
+            <div><span class="kicker" data-zh="当前上下文" data-en="Current context">当前上下文</span><h2 id="contextTitle" data-zh="还没有正在推进的任务" data-en="No active work yet">还没有正在推进的任务</h2></div>
+            <span class="today-context-state" id="contextState">0 / 3</span>
+          </div>
+          <div class="today-context-map" aria-hidden="true">
+            <span class="today-context-file">
+              <svg><use href="#icon-plan"></use></svg>
+            </span>
+            <span class="today-context-rail">
+              <i class="today-context-node" data-context-step="0"></i>
+              <i class="today-context-node" data-context-step="1"></i>
+              <i class="today-context-node" data-context-step="2"></i>
+            </span>
+          </div>
+          <p class="sr-only" id="contextDescription" data-zh="进入练习室，或把最近发生的对话交给 Pilo，系统会保留上下文和下一步。" data-en="Open the practice room or share a recent conversation with Pilo; the workspace keeps context and next steps.">进入练习室，或把最近发生的对话交给 Pilo，系统会保留上下文和下一步。</p>
+          <button class="btn btn-quiet" type="button" data-view-target="plan" data-zh="建立今日任务" data-en="Create a goal">建立今日任务</button>
+        </article>
+
+        <article class="glass-card span-7 reveal today-recent-card" style="--i:4">
+          <div class="card-head">
+            <div><h2 data-zh="最近成果" data-en="Recent output">最近成果</h2></div>
+            <button class="text-btn" type="button" data-view-target="assets" data-zh="查看全部" data-en="View all">查看全部</button>
+          </div>
+          <div class="recent-strip" id="recentStrip"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MEMORY -->
+    <section class="view memory-redesign" data-view="memory" id="view-memory" role="tabpanel" hidden>
+      <header class="memory-page-head reveal" style="--i:0">
+        <h1 class="sr-only" data-zh="记忆库" data-en="Memory">记忆库</h1>
+        <div class="memory-page-summary">
+          <div><strong id="memoryLibraryTotal">0</strong><span data-zh="长期记忆" data-en="Memories">长期记忆</span></div>
+          <div><strong id="memoryLibraryResolved">0</strong><span data-zh="已解决" data-en="Resolved">已解决</span></div>
+          <div><strong id="memoryLibraryChanges">0</strong><span data-zh="近期变化" data-en="Changes">近期变化</span></div>
+          <button type="button" id="memoryTalkButton">
+            <svg aria-hidden="true"><use href="#icon-chat"></use></svg>
+            <span data-zh="和 Pilo 补充" data-en="Update with Pilo">和 Pilo 补充</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="memory-library-layout reveal" style="--i:1">
+        <aside class="memory-filter-panel" aria-label="记忆筛选">
+          <label class="memory-search-field" for="memoryLibrarySearch">
+            <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+            <span class="sr-only">搜索记忆</span>
+            <input id="memoryLibrarySearch" type="search" placeholder="搜索人物、项目或事件">
+          </label>
+          <div class="memory-category-list" id="memoryCategoryFilters"></div>
+          <div class="memory-filter-foot">
+            <span data-zh="状态" data-en="Status">状态</span>
+            <div class="memory-status-filter" id="memoryStatusFilter" role="group" aria-label="记忆状态">
+              <button type="button" class="is-active" data-memory-status="active" data-zh="有效" data-en="Active">有效</button>
+              <button type="button" data-memory-status="resolved" data-zh="已解决" data-en="Resolved">已解决</button>
+              <button type="button" data-memory-status="all" data-zh="全部" data-en="All">全部</button>
+            </div>
+          </div>
+        </aside>
+
+        <section class="memory-index-panel" aria-labelledby="memoryIndexTitle">
+          <header class="memory-index-head">
+            <div>
+              <span id="memoryIndexCount">0 条</span>
+              <h2 id="memoryIndexTitle" data-zh="最近 30 天" data-en="Last 30 days">最近 30 天</h2>
+            </div>
+            <div class="memory-index-tools">
+              <label class="memory-date-field" for="memoryDateFilter">
+                <span class="sr-only">按日期筛选记忆</span>
+                <select id="memoryDateFilter">
+                  <option value="30d" selected>最近 30 天</option>
+                  <option value="today">今天</option>
+                  <option value="7d">最近 7 天</option>
+                  <option value="thisMonth">本月</option>
+                  <option value="lastMonth">上月</option>
+                  <option value="all">全部时间</option>
+                </select>
+              </label>
+              <div class="memory-view-switch" id="memoryViewSwitch" role="group" aria-label="记忆视图">
+                <button type="button" class="is-active" data-memory-view="list" aria-label="列表视图">
+                  <svg aria-hidden="true"><use href="#icon-plan"></use></svg>
+                </button>
+                <button type="button" data-memory-view="table" aria-label="表格视图">
+                  <svg aria-hidden="true"><use href="#icon-data"></use></svg>
+                </button>
+              </div>
+            </div>
+          </header>
+          <div class="memory-library-list" id="memoryLibraryList" aria-live="polite"></div>
+        </section>
+
+        <aside class="memory-detail-panel" id="memoryDetailPanel" aria-live="polite">
+          <div class="memory-detail-empty">
+            <svg aria-hidden="true"><use href="#icon-layers"></use></svg>
+            <strong data-zh="选择一条记忆" data-en="Select a memory">选择一条记忆</strong>
+            <span data-zh="查看来源、调整分类或标记已解决。" data-en="Review its source, category, or status.">查看来源、调整分类或标记已解决。</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PRACTICE -->
+    <section class="view practice-redesign" data-view="practice" id="view-practice" role="tabpanel" hidden>
+      <section class="practice-setup-shell reveal" id="practiceSetup" style="--i:0">
+        <header class="practice-masthead">
+          <h1 class="sr-only" data-zh="练习室" data-en="Practice room">练习室</h1>
+          <div class="practice-masthead-actions">
+            <span class="memory-cue" id="practiceMemoryCue" hidden></span>
+            <div class="segmented practice-mode" id="practiceMode" role="group" aria-label="Practice mode">
+              <button class="is-active" type="button" data-mode="focus" aria-label="逐题复盘">
+                <svg aria-hidden="true"><use href="#icon-plan"></use></svg>
+                <span data-zh="逐题" data-en="Focus">逐题</span>
+              </button>
+              <button type="button" data-mode="stress" aria-label="压力追问">
+                <svg aria-hidden="true"><use href="#icon-practice"></use></svg>
+                <span data-zh="追问" data-en="Stress">追问</span>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <section class="practice-lanes" aria-labelledby="practiceLanesTitle">
+          <header class="practice-panel-label">
+            <div>
+              <span data-zh="固定练习场" data-en="Practice spaces">固定练习场</span>
+              <h2 id="practiceLanesTitle" data-zh="选择场景" data-en="Choose a space">选择场景</h2>
+            </div>
+            <span class="practice-track-meta"><strong id="practiceTrackCount">4</strong><span data-zh="个练习场" data-en="spaces">个练习场</span></span>
+          </header>
+          <div class="practice-track-grid" id="practiceTracks"></div>
+          <span class="sr-only" id="practiceActiveIndex">01 / 04</span>
+        </section>
+
+        <div class="practice-config">
+          <div class="role-panel" id="practiceRolePanel">
+            <div class="field practice-field">
+              <span class="practice-field-icon"><svg aria-hidden="true"><use href="#icon-data"></use></svg></span>
+              <label for="practiceIndustry" data-zh="行业" data-en="Industry">行业</label>
+              <select id="practiceIndustry"></select>
+            </div>
+            <div class="field practice-field">
+              <span class="practice-field-icon"><svg aria-hidden="true"><use href="#icon-plan"></use></svg></span>
+              <label for="practiceJob" data-zh="岗位" data-en="Role">岗位</label>
+              <select id="practiceJob"></select>
+            </div>
+          </div>
+          <div class="practice-memory-context" id="practiceSelectedContext">
+            <span class="practice-memory-context__label" data-zh="本次依据" data-en="Context">本次依据</span>
+            <div class="practice-memory-stack" id="practiceMemoryStack"></div>
+            <div class="practice-memory-actions" id="practiceMemoryActions"></div>
+          </div>
+          <label class="practice-record-choice" for="practiceRecordToggle">
+            <input id="practiceRecordToggle" type="checkbox">
+            <span class="practice-record-choice__icon"><svg aria-hidden="true"><use href="#icon-mic"></use></svg></span>
+            <span><strong data-zh="语音复盘" data-en="Voice review">语音复盘</strong></span>
+          </label>
+          <button class="btn btn-primary practice-start" id="startPracticeButton" type="button">
+            <span data-zh="开始练习" data-en="Start practice">开始练习</span>
+            <span class="practice-start-icon"><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="practice-session practice-session--redesign" id="practiceSession" data-practice-layout="interview" tabindex="-1" hidden>
+        <header class="practice-session-head">
+          <div class="practice-session-title">
+            <button class="practice-back" id="practiceBackButton" type="button" aria-label="返回训练场景">
+              <svg aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+              <span data-zh="返回" data-en="Back">返回</span>
+            </button>
+            <span class="practice-session-mark"><svg aria-hidden="true"><use href="#icon-practice"></use></svg></span>
+            <div>
+              <span class="practice-session-label" data-zh="正在练习" data-en="In practice">正在练习</span>
+              <h1 id="practiceTrackName">技术面试</h1>
+            </div>
+          </div>
+          <div class="practice-session-meta">
+            <span class="practice-session-progress" id="practiceProgress">1 / 5</span>
+            <span class="practice-session-timer" id="practiceTimer">00:00</span>
+            <span class="practice-recording-status" id="practiceRecordingStatus" hidden><i></i><span data-zh="录音中" data-en="Recording">录音中</span></span>
+            <span class="practice-session-live"><i></i><span data-zh="实时" data-en="Live">实时</span></span>
+          </div>
+        </header>
+
+        <div class="practice-session-board">
+          <section class="practice-tool-panel" id="practiceToolPanel"></section>
+          <article class="practice-question-card" id="practiceQuestionCard">
+            <div class="practice-question-top">
+              <div>
+                <span class="practice-question-label" id="practiceQuestionLabel" data-zh="当前问题" data-en="Current question">当前问题</span>
+                <h2 id="practiceQuestion">—</h2>
+              </div>
+              <button class="practice-speaker" id="readPracticeButton" type="button" aria-label="朗读题目">
+                <svg aria-hidden="true"><use href="#icon-mic"></use></svg>
+              </button>
+            </div>
+            <p class="practice-context" id="practiceContext"></p>
+            <div class="practice-session-memory" id="practiceSessionMemory"></div>
+            <div class="practice-hints" id="practiceHints"></div>
+            <div class="practice-response-tools" id="practiceResponseTools"></div>
+            <label class="sr-only" for="practiceAnswer" data-zh="你的回答" data-en="Your answer">你的回答</label>
+            <textarea id="practiceAnswer" class="practice-answer" rows="6"></textarea>
+            <div class="practice-voice-row">
+              <button class="practice-voice" id="practiceVoiceButton" type="button">
+                <svg aria-hidden="true"><use href="#icon-mic"></use></svg>
+                <span data-zh="语音作答" data-en="Answer by voice">语音作答</span>
+              </button>
+              <span id="voiceStatus" class="practice-voice-status" data-zh="停顿 5 秒会提交" data-en="Pause for 5 seconds to submit">停顿 5 秒会提交</span>
+            </div>
+            <div class="practice-actions">
+              <button class="practice-submit" id="submitPracticeButton" type="button">
+                <span data-zh="提交回答" data-en="Submit answer">提交回答</span>
+                <i><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></i>
+              </button>
+              <button class="practice-secondary" id="practiceHintButton" type="button" data-zh="给我线索" data-en="Give me a cue">给我线索</button>
+              <button class="practice-secondary" id="nextPracticeButton" type="button" data-zh="下一题" data-en="Next question" hidden>下一题</button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="practice-feedback practice-feedback--redesign" id="practiceFeedback">
+          <div class="practice-feedback-empty">
+            <span><svg aria-hidden="true"><use href="#icon-lock"></use></svg></span>
+            <strong data-zh="提交后解锁分析" data-en="Analysis unlocks after submission">提交后解锁分析</strong>
+          </div>
+        </aside>
+      </section>
+      <section class="glass-card practice-summary" id="practiceSummary" hidden>
+        <div class="card-head">
+          <div><span class="kicker" data-zh="本轮复盘" data-en="Session review">本轮复盘</span><h2 data-zh="表现与下一步" data-en="Performance and next step">表现与下一步</h2></div>
+          <div class="practice-summary-actions">
+            <button class="btn btn-quiet" id="practiceSummaryBackButton" type="button" data-zh="返回训练场景" data-en="Back to scenarios">返回训练场景</button>
+            <button class="btn btn-secondary" id="downloadPracticeReportButton" type="button">
+              <svg aria-hidden="true"><use href="#icon-download"></use></svg>
+              <span data-zh="下载报告" data-en="Download report">下载报告</span>
+            </button>
+            <button class="btn btn-secondary" id="restartPracticeButton" type="button" data-zh="再练一轮" data-en="Run again">再练一轮</button>
+          </div>
+        </div>
+        <div class="summary-grid practice-summary-overview">
+          <div class="chart-box"><canvas id="practiceRadar"></canvas></div>
+          <div id="practiceSummaryCopy" class="summary-copy"></div>
+        </div>
+        <section class="practice-recording-panel" id="practiceRecordingPanel" hidden></section>
+        <div id="practiceSummaryDetails" class="practice-summary-details"></div>
+      </section>
+    </section>
+
+    <!-- DATA -->
+    <section class="view data-redesign" data-view="data" id="view-data" role="tabpanel" hidden>
+      <div class="data-page-head reveal" style="--i:0">
+        <div class="data-title-block">
+          <h1 class="sr-only"><span data-zh="数据画布" data-en="Data canvas">数据画布</span></h1>
+          <span class="data-source-badge" id="dataSourceBadge"><i></i><span data-zh="等待数据" data-en="No data">等待数据</span></span>
+          <span class="memory-cue" id="dataMemoryCue" hidden></span>
+        </div>
+        <div class="data-head-actions">
+          <button class="data-head-btn" id="downloadDataButton" type="button" disabled>
+            <svg aria-hidden="true"><use href="#icon-download"></use></svg>
+            <span data-zh="导出报告" data-en="Export report">导出报告</span>
+          </button>
+          <button class="data-head-btn" id="dataAuditButton" type="button" disabled>
+            <svg aria-hidden="true"><use href="#icon-shield"></use></svg>
+            <span data-zh="核验" data-en="Verify">核验</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="data-workspace reveal" style="--i:1">
+        <aside class="data-source-card">
+          <div class="data-panel-head">
+            <div class="data-panel-title"><span class="data-panel-icon"><svg aria-hidden="true"><use href="#icon-layers"></use></svg></span><span data-zh="数据源" data-en="Data source">数据源</span></div>
+            <span class="data-panel-meta" id="dataImportState" data-zh="未导入" data-en="Empty">未导入</span>
+          </div>
+
+          <div class="data-source-tabs" role="tablist" aria-label="数据源方式">
+            <button class="is-active" type="button" data-data-source="paste" data-zh="粘贴表格" data-en="Paste table">粘贴表格</button>
+            <button type="button" data-data-source="file" data-zh="上传文件" data-en="Upload file">上传文件</button>
+          </div>
+
+          <div class="data-import-pane" id="dataPastePane">
+            <label class="sr-only" for="dataPasteInput" data-zh="粘贴文本表格" data-en="Paste a table">粘贴文本表格</label>
+            <textarea class="data-paste-input" id="dataPasteInput" rows="7" placeholder="粘贴 Excel、网页或聊天记录中的表格内容……"></textarea>
+            <button class="data-parse-button" id="parsePasteButton" type="button">
+              <span data-zh="识别表格" data-en="Read table">识别表格</span>
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </button>
+          </div>
+
+          <div class="data-import-pane" id="dataFilePane" hidden>
+            <label class="data-upload-zone" for="datasetFile">
+              <input id="datasetFile" type="file" accept=".csv,.xlsx" hidden>
+              <span class="data-upload-icon"><svg aria-hidden="true"><use href="#icon-upload"></use></svg></span>
+              <strong data-zh="选择 CSV 或 Excel" data-en="Choose CSV or Excel">选择 CSV 或 Excel</strong>
+              <span data-zh="最大 8 MB" data-en="Up to 8 MB">最大 8 MB</span>
+            </label>
+          </div>
+
+          <div class="data-parse-state" id="dataParseState">
+            <span><i></i><span data-zh="等待识别分隔符与表头" data-en="Waiting for delimiter and headers">等待识别分隔符与表头</span></span>
+          </div>
+          <div class="data-schema-list" id="dataSchemaList"></div>
+          <div class="dataset-meta" id="datasetMeta"></div>
+        </aside>
+
+        <section class="data-analysis-card">
+          <div class="data-query-row">
+            <label class="sr-only" for="dataQuestion" data-zh="分析问题" data-en="Analysis question">分析问题</label>
+            <input class="data-question-input" id="dataQuestion" placeholder="" disabled>
+            <button class="data-analyze-button" id="analyzeDataButton" type="button" disabled>
+              <span data-zh="开始分析" data-en="Analyze">开始分析</span>
+            </button>
+          </div>
+
+          <div class="data-suggestion-row" aria-label="分析建议">
+            <button type="button" data-data-question="标出主要异常值" data-zh="异常值" data-en="Outliers">异常值</button>
+            <button type="button" data-data-question="比较各分组的平均值和置信区间" data-zh="置信区间" data-en="Confidence">置信区间</button>
+            <button type="button" data-data-question="比较各分组的平均值" data-zh="分组对比" data-en="Compare">分组对比</button>
+            <button type="button" data-data-question="分析趋势变化" data-zh="趋势" data-en="Trend">趋势</button>
+            <button type="button" data-data-question="绘制字段之间的相关性热力图" data-zh="热力图" data-en="Heatmap">热力图</button>
+            <button type="button" data-data-question="比较各实验分组的数据分布" data-zh="实验分布" data-en="Distribution">实验分布</button>
+          </div>
+
+          <div class="data-metric-strip" id="dataMetricStrip">
+            <div><span data-zh="样本量" data-en="Rows">样本量</span><strong id="dataMetricRows">—</strong><b data-zh="行" data-en="rows">行</b></div>
+            <div><span data-zh="中位数" data-en="Median">中位数</span><strong id="dataMetricMedian">—</strong><b data-zh="当前指标" data-en="Metric">当前指标</b></div>
+            <div><span>95% CI</span><strong id="dataMetricCi">—</strong><b data-zh="区间" data-en="Interval">区间</b></div>
+            <div><span data-zh="问题" data-en="Issues">问题</span><strong id="dataMetricOutliers">—</strong><b data-zh="待处理" data-en="Open">待处理</b></div>
+          </div>
+
+          <div class="data-chart-section">
+            <div class="data-chart-head">
+              <div class="data-chart-title">
+                <span class="data-chart-label" data-zh="分析图" data-en="Analysis chart">分析图</span>
+                <h2 id="chartHeading" data-zh="等待数据与问题" data-en="Waiting for data">等待数据与问题</h2>
+              </div>
+              <div class="data-chart-actions">
+                <button id="askDataCompanionButton" type="button" disabled data-zh="问 Pilo" data-en="Ask Pilo">问 Pilo</button>
+                <button id="renameDataAnalysisButton" type="button" disabled data-zh="命名分析" data-en="Name analysis">命名分析</button>
+                <button id="downloadChartButton" type="button" disabled data-zh="下载 PNG" data-en="Download PNG">下载 PNG</button>
+              </div>
+            </div>
+            <div class="data-chart-wrap">
+              <canvas id="dataChart"></canvas>
+              <div class="data-chart-empty" id="chartEmpty">
+                <span><svg aria-hidden="true"><use href="#icon-data"></use></svg></span>
+                <strong data-zh="粘贴表格或上传文件" data-en="Paste a table or upload a file">粘贴表格或上传文件</strong>
+              </div>
+            </div>
+            <div class="data-editor" id="dataEditor" hidden>
+              <label><span data-zh="标题" data-en="Title">标题</span><input id="chartTitle"></label>
+              <label><span data-zh="图表" data-en="Chart">图表</span><select id="chartType"><option value="bar">Bar</option><option value="line">Line</option><option value="doughnut">Doughnut</option><option value="heatmap">Heatmap</option><option value="scatter">Scatter</option><option value="box">Box plot</option></select></label>
+              <label id="chartXField"><span data-zh="分类" data-en="Dimension">分类</span><select id="chartX"></select></label>
+              <label id="chartYField"><span data-zh="数值" data-en="Metric">数值</span><select id="chartY"></select></label>
+              <label id="chartAggField"><span data-zh="聚合" data-en="Aggregate">聚合</span><select id="chartAgg"><option value="sum">Sum</option><option value="avg">Average</option></select></label>
+            </div>
+          </div>
+        </section>
+
+        <aside class="data-quality-card">
+          <div class="data-panel-head">
+            <div class="data-panel-title"><span class="data-panel-icon"><svg aria-hidden="true"><use href="#icon-shield"></use></svg></span><span data-zh="数据质量" data-en="Data quality">数据质量</span></div>
+            <span class="data-panel-meta" id="dataQualityScoreLabel">—</span>
+          </div>
+          <div class="data-quality-ring" id="dataQualityRing">
+            <svg viewBox="0 0 148 148" aria-hidden="true">
+              <circle class="data-quality-track" cx="74" cy="74" r="58"></circle>
+              <circle class="data-quality-value" id="dataQualityValue" cx="74" cy="74" r="58"></circle>
+            </svg>
+            <div><strong id="dataQualityScore">—</strong><span data-zh="质量分" data-en="Score">质量分</span></div>
+          </div>
+          <div class="data-quality-list">
+            <div><span><i></i><span data-zh="缺失值" data-en="Missing">缺失值</span></span><b id="dataMissingCount">—</b></div>
+            <div><span><i></i><span data-zh="重复行" data-en="Duplicates">重复行</span></span><b id="dataDuplicateCount">—</b></div>
+            <div class="is-alert"><span><i></i><span data-zh="异常点" data-en="Outliers">异常点</span></span><b id="dataOutlierCount">—</b></div>
+            <div><span><i></i><span data-zh="类型冲突" data-en="Type conflicts">类型冲突</span></span><b id="dataTypeConflictCount">—</b></div>
+          </div>
+          <button class="data-audit-link" id="dataAuditLink" type="button" disabled>
+            <span data-zh="查看原始行核验" data-en="Inspect source rows">查看原始行核验</span>
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </button>
+        </aside>
+      </div>
+
+      <div class="data-lower-grid reveal" style="--i:2">
+        <section class="data-anomaly-card">
+          <div class="data-panel-head">
+            <div class="data-panel-title"><span class="data-panel-icon"><svg aria-hidden="true"><use href="#icon-alert"></use></svg></span><span data-zh="数据问题" data-en="Data issues">数据问题</span></div>
+            <span class="data-panel-meta" id="dataAnomalyMethod" data-zh="等待分析" data-en="Waiting">等待分析</span>
+          </div>
+          <div class="data-issue-toolbar">
+            <div class="data-issue-filters" id="dataIssueFilters" role="group" aria-label="问题筛选">
+              <button class="is-active" type="button" data-issue-filter="all"><span data-zh="全部" data-en="All">全部</span><b id="dataIssueCountAll">0</b></button>
+              <button type="button" data-issue-filter="missing"><span data-zh="缺失" data-en="Missing">缺失</span><b id="dataIssueCountMissing">0</b></button>
+              <button type="button" data-issue-filter="duplicate"><span data-zh="重复" data-en="Duplicate">重复</span><b id="dataIssueCountDuplicate">0</b></button>
+              <button type="button" data-issue-filter="outlier"><span data-zh="异常" data-en="Outlier">异常</span><b id="dataIssueCountOutlier">0</b></button>
+              <button type="button" data-issue-filter="type"><span data-zh="类型" data-en="Type">类型</span><b id="dataIssueCountType">0</b></button>
+            </div>
+            <div class="data-issue-actions">
+              <select id="dataExportFormat" aria-label="导出格式">
+                <option value="xlsx">XLSX</option>
+                <option value="csv">CSV</option>
+              </select>
+              <button type="button" id="exportIssuesButton" disabled>
+                <svg aria-hidden="true"><use href="#icon-download"></use></svg>
+                <span data-zh="问题" data-en="Issues">问题</span>
+              </button>
+              <button type="button" id="exportCorrectedButton" disabled>
+                <svg aria-hidden="true"><use href="#icon-download"></use></svg>
+                <span data-zh="修正数据" data-en="Clean data">修正数据</span>
+              </button>
+              <button type="button" id="reanalyzeDataButton" disabled>
+                <svg aria-hidden="true"><use href="#icon-spark"></use></svg>
+                <span data-zh="重新分析" data-en="Reanalyze">重新分析</span>
+              </button>
+            </div>
+          </div>
+          <div class="data-table-wrap">
+            <table class="data-detail-table">
+              <thead><tr><th data-zh="行" data-en="Row">行</th><th data-zh="问题" data-en="Issue">问题</th><th data-zh="字段 / 值" data-en="Field / value">字段 / 值</th><th data-zh="依据" data-en="Reason">依据</th><th data-zh="处理" data-en="Action">处理</th></tr></thead>
+              <tbody id="dataAnomalyRows"></tbody>
+            </table>
+          </div>
+          <div class="data-anomaly-detail" id="dataAnomalyDetail" hidden></div>
+        </section>
+
+        <section class="data-confidence-card">
+          <div class="data-panel-head">
+            <div class="data-panel-title"><span class="data-panel-icon"><svg aria-hidden="true"><use href="#icon-chart"></use></svg></span><span data-zh="置信区间" data-en="Confidence">置信区间</span></div>
+            <span class="data-panel-meta" id="dataConfidenceMethod" data-zh="等待分析" data-en="Waiting">等待分析</span>
+          </div>
+          <div class="data-confidence-list" id="dataConfidenceList"></div>
+        </section>
+
+        <section class="data-insight-card">
+          <div class="data-panel-head">
+            <div class="data-panel-title"><span class="data-panel-icon"><svg aria-hidden="true"><use href="#icon-spark"></use></svg></span><span data-zh="发现" data-en="Findings">发现</span></div>
+          </div>
+          <div id="dataInsights"><p data-zh="分析后生成可追溯结论。" data-en="Findings appear after analysis.">分析后生成可追溯结论。</p></div>
+        </section>
+      </div>
+
+      <section class="data-analysis-memory-card reveal" id="dataAnalysisMemoryCard" style="--i:3">
+        <header class="data-analysis-memory-head">
+          <div>
+            <span class="data-panel-icon"><svg aria-hidden="true"><use href="#icon-layers"></use></svg></span>
+            <div><span class="kicker" data-zh="可引用分析" data-en="Referenceable analyses">可引用分析</span><strong data-zh="分析记忆" data-en="Analysis memory">分析记忆</strong></div>
+          </div>
+          <div class="data-analysis-memory-tools">
+            <span id="dataAnalysisHistoryCount">0</span>
+            <button type="button" id="compareDataAnalysesButton" disabled>
+              <svg aria-hidden="true"><use href="#icon-layers"></use></svg>
+              <span data-zh="对比所选" data-en="Compare selected">对比所选</span>
+            </button>
+            <button type="button" id="refreshDataAnalysisHistoryButton" data-zh="刷新" data-en="Refresh">刷新</button>
+          </div>
+        </header>
+        <div class="data-analysis-history" id="dataAnalysisHistory"></div>
+      </section>
+
+      <section class="data-evidence-card reveal" style="--i:4">
+        <div class="data-evidence-copy">
+          <span class="data-evidence-icon"><svg aria-hidden="true"><use href="#icon-shield"></use></svg></span>
+          <div>
+            <strong data-zh="证据局" data-en="Evidence Court">证据局</strong>
+            <span id="evidenceProfileNote" data-zh="当前按通用职业推荐" data-en="Recommended for a general profile">当前按通用职业推荐</span>
+          </div>
+        </div>
+        <button class="data-head-btn data-evidence-button" id="openEvidenceButton" type="button">
+          <span data-zh="进入证据局" data-en="Open Evidence Court">进入证据局</span>
+          <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+        </button>
+      </section>
+    </section>
+
+    <!-- PLAN -->
+    <section class="view plan-redesign" data-view="plan" id="view-plan" role="tabpanel" hidden>
+      <div class="plan-page-head reveal" style="--i:0">
+        <div class="plan-title-row">
+          <h1 class="sr-only"><span data-zh="任务便签" data-en="Task Notes">任务便签</span></h1>
+          <span class="plan-count" id="planCount">0</span>
+        </div>
+        <div class="plan-create-actions">
+          <button class="plan-new-button" id="togglePlanFormButton" type="button">
+            <svg aria-hidden="true"><use href="#icon-plus"></use></svg>
+            <span data-zh="新便签" data-en="New note">新便签</span>
+          </button>
+          <button class="plan-free-button" id="newFreeListButton" type="button">
+            <svg aria-hidden="true"><use href="#icon-edit"></use></svg>
+            <span data-zh="自由清单" data-en="Free list">自由清单</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="plan-compose-panel reveal" id="planFormPanel" hidden>
+        <div class="plan-compose-head">
+          <div class="plan-compose-modes" id="planCreateMode">
+            <button class="is-active" type="button" data-plan-mode="system" data-zh="系统计划" data-en="Planned">系统计划</button>
+            <button type="button" data-plan-mode="custom" data-zh="自由清单" data-en="Free list">自由清单</button>
+          </div>
+          <button class="plan-compose-close" id="closePlanFormButton" type="button" aria-label="关闭">
+            <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+          </button>
+        </div>
+        <div class="plan-compose-fields" id="systemPlanFields">
+          <label><span data-zh="任务" data-en="Task">任务</span><input id="goalTitle" placeholder="例：两周后完成技术面试准备"></label>
+          <label><span data-zh="截止" data-en="Deadline">截止</span><input id="goalDate" type="date"></label>
+          <label><span data-zh="产出" data-en="Output">产出</span><input id="goalOutput" placeholder="例：可复用的回答与复盘"></label>
+        </div>
+        <div class="plan-compose-fields plan-compose-fields--free" id="freePlanFields" hidden>
+          <label><span data-zh="清单名称" data-en="List name">清单名称</span><input id="freePlanTitle" placeholder="例：本周待办"></label>
+          <label><span data-zh="可选截止" data-en="Optional due">可选截止</span><input id="freePlanDate" type="date"></label>
+          <label class="plan-compose-items"><span data-zh="逐行写任务" data-en="One task per line">逐行写任务</span><textarea id="goalItems" rows="4" placeholder="整理桌面&#10;预约体检&#10;确认会议材料"></textarea></label>
+        </div>
+        <button class="plan-create-note" id="createPlanButton" type="button">
+          <span data-zh="生成便签" data-en="Create note">生成便签</span>
+          <i><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></i>
+        </button>
+      </section>
+
+      <div class="plan-toolbar reveal" style="--i:2">
+        <div class="segmented plan-filters" id="planFilters" role="group" aria-label="Task note filter">
+          <button class="is-active" type="button" data-plan-filter="active" data-zh="进行中" data-en="Active">进行中</button>
+          <button type="button" data-plan-filter="ready" data-zh="待归档" data-en="Ready">待归档</button>
+          <button type="button" data-plan-filter="archived" data-zh="已归档" data-en="Archived">已归档</button>
+        </div>
+      </div>
+      <section class="task-note-wall" id="planGrid" aria-live="polite"></section>
+      <div class="crumple-overlay" id="crumpleOverlay" hidden>
+        <div class="crumple-scrim"></div>
+        <div class="crumple-stage">
+          <div class="crumple-paper" id="crumplePaper"></div>
+          <p class="crumple-caption" id="crumpleCaption" data-zh="正在把已完成的便签归档…" data-en="Archiving the completed note…">正在把已完成的便签归档…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="view research-redesign" data-view="research" id="view-research" role="tabpanel" hidden>
+      <div class="research-page-head reveal" style="--i:0">
+        <div class="research-title-row">
+          <h1 class="sr-only"><span data-zh="研究助手" data-en="Research assistant">研究助手</span></h1>
+          <span class="research-count" id="researchSourceCount">0</span>
+          <span class="memory-cue" id="researchMemoryCue" hidden></span>
+        </div>
+        <div class="research-head-actions">
+          <button class="research-head-button" id="newResearchProjectButton" type="button">
+            <svg aria-hidden="true"><use href="#icon-plus"></use></svg>
+            <span data-zh="新建" data-en="New">新建</span>
+          </button>
+          <button class="research-head-button" id="importResearchButton" type="button">
+            <svg aria-hidden="true"><use href="#icon-upload"></use></svg>
+            <span data-zh="导入文献" data-en="Import paper">导入文献</span>
+          </button>
+          <input id="researchFileInput" type="file" accept=".pdf,.txt,.md,.csv" hidden>
+          <select class="research-export-format" id="researchExportFormat" aria-label="导出格式" disabled>
+            <option value="docx">Word</option>
+            <option value="pdf">PDF</option>
+          </select>
+          <button class="research-head-button is-primary" id="exportResearchButton" type="button" disabled>
+            <svg aria-hidden="true"><use href="#icon-download"></use></svg>
+            <span data-zh="导出" data-en="Export">导出</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="research-project-bar reveal" style="--i:1">
+        <label><span data-zh="主题" data-en="Topic">主题</span><input id="researchProjectTitle" placeholder=""></label>
+        <label><span data-zh="研究问题" data-en="Question">研究问题</span><input id="researchQuestion" placeholder=""></label>
+        <button id="saveResearchProjectButton" type="button">
+          <svg aria-hidden="true"><use href="#icon-check"></use></svg>
+          <span data-zh="保存" data-en="Save">保存</span>
+        </button>
+      </section>
+
+      <div class="research-workspace reveal" style="--i:2">
+        <aside class="research-source-panel">
+          <div class="research-panel-head">
+            <div><span class="research-panel-icon"><svg aria-hidden="true"><use href="#icon-book"></use></svg></span><strong data-zh="文献来源" data-en="Sources">文献来源</strong></div>
+            <span id="researchSourceMeta">0</span>
+          </div>
+          <label class="research-source-input">
+            <span class="sr-only" data-zh="粘贴论文内容" data-en="Paste paper content">粘贴论文内容</span>
+            <textarea id="researchSourceText" rows="8" placeholder="标题、作者、摘要、结果与局限"></textarea>
+          </label>
+          <button class="research-add-source" id="addResearchSourceButton" type="button">
+            <span data-zh="添加来源" data-en="Add source">添加来源</span>
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </button>
+          <div class="research-source-list" id="researchSourceList"></div>
+        </aside>
+
+        <section class="research-matrix-panel">
+          <div class="research-panel-head">
+            <div><span class="research-panel-icon"><svg aria-hidden="true"><use href="#icon-layers"></use></svg></span><strong data-zh="证据矩阵" data-en="Evidence matrix">证据矩阵</strong></div>
+            <button class="research-analyze" id="analyzeResearchButton" type="button">
+              <svg aria-hidden="true"><use href="#icon-spark"></use></svg>
+              <span data-zh="生成综述" data-en="Synthesize">生成综述</span>
+            </button>
+          </div>
+          <div class="research-matrix-wrap">
+            <table class="research-matrix">
+              <thead><tr><th data-zh="来源" data-en="Source">来源</th><th data-zh="方法" data-en="Method">方法</th><th data-zh="样本" data-en="Sample">样本</th><th data-zh="发现" data-en="Finding">发现</th><th data-zh="局限" data-en="Limit">局限</th></tr></thead>
+              <tbody id="researchMatrixRows"></tbody>
+            </table>
+          </div>
+          <div class="research-empty" id="researchMatrixEmpty">
+            <span><svg aria-hidden="true"><use href="#icon-book"></use></svg></span>
+            <strong data-zh="等待文献" data-en="Waiting for sources">等待文献</strong>
+          </div>
+        </section>
+
+        <aside class="research-gap-panel">
+          <div class="research-panel-head">
+            <div><span class="research-panel-icon"><svg aria-hidden="true"><use href="#icon-spark"></use></svg></span><strong data-zh="研究缺口" data-en="Research gaps">研究缺口</strong></div>
+            <span id="researchGapMeta">0</span>
+          </div>
+          <div class="research-gap-list" id="researchGapList"></div>
+        </aside>
+      </div>
+
+      <section class="research-memory-panel reveal" id="researchMemoryPanel" style="--i:3">
+        <header class="research-memory-head">
+          <div>
+            <span class="research-panel-icon"><svg aria-hidden="true"><use href="#icon-layers"></use></svg></span>
+            <div><span class="kicker" data-zh="跨文献知识" data-en="Cross-source knowledge">跨文献知识</span><strong data-zh="研究记忆" data-en="Research memory">研究记忆</strong></div>
+          </div>
+          <span id="researchMemoryMeta">0</span>
+          <button type="button" id="openResearchMemoryButton" data-zh="查看记忆库" data-en="Open memory">查看记忆库</button>
+        </header>
+        <div class="research-memory-brief" id="researchMemoryBrief"></div>
+        <div class="research-memory-impact" id="researchMemoryImpact" hidden></div>
+      </section>
+
+      <section class="research-synthesis-panel reveal" id="researchSynthesisPanel" style="--i:4">
+        <div class="research-panel-head">
+          <div><span class="research-panel-icon"><svg aria-hidden="true"><use href="#icon-chat"></use></svg></span><strong data-zh="证据综述" data-en="Evidence review">证据综述</strong></div>
+          <span id="researchSynthesisMeta"></span>
+        </div>
+        <div class="research-synthesis" id="researchSynthesis"></div>
+      </section>
+    </section>
+
+    <!-- ASSETS -->
+    <section class="view" data-view="assets" id="view-assets" role="tabpanel" hidden>
+      <div class="page-head reveal" style="--i:0">
+        <div>
+          <p class="eyebrow"><span></span><span data-zh="个人记忆与成果" data-en="Memory and outputs">个人记忆与成果</span></p>
+          <h1><span data-zh="个人档案" data-en="Personal profile">个人档案</span></h1>
+        </div>
+        <div class="inline-actions reveal" style="--i:1">
+          <button class="btn btn-quiet" type="button" data-view-target="today">
+            <svg aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+            <span data-zh="返回工作总览" data-en="Back to Workspace">返回工作总览</span>
+          </button>
+          <button class="btn btn-secondary" id="editProfileButton" type="button" data-zh="记忆与偏好" data-en="Memory & preferences">记忆与偏好</button>
+          <button class="btn btn-primary" id="exportReportButton" type="button" data-zh="导出 PDF" data-en="Export PDF">导出 PDF</button>
+        </div>
+      </div>
+      <div class="bento asset-bento">
+        <article class="glass-card span-4 reveal profile-card" style="--i:2">
+          <span class="profile-avatar" id="assetAvatar">G</span>
+          <span class="kicker" data-zh="个人信息" data-en="Profile">个人信息</span>
+          <span class="profile-memory-id" id="profileMemoryId">MP-GUEST</span>
+          <h2 id="assetName" data-zh="游客档案" data-en="Guest profile">游客档案</h2>
+          <p id="assetSummary" data-zh="建立你的个人记忆索引。" data-en="Build your personal memory index.">建立你的个人记忆索引。</p>
+          <div class="profile-memory-bars" id="profileMemoryBars"></div>
+          <div class="profile-facts" id="profileFacts"></div>
+        </article>
+        <article class="glass-card span-8 reveal" style="--i:3">
+          <div class="card-head"><div><span class="kicker" data-zh="个人表现" data-en="Personal performance">个人表现</span><h2 data-zh="最近趋势" data-en="Recent trend">最近趋势</h2></div></div>
+          <div class="chart-box asset-chart"><canvas id="assetTrend"></canvas><div class="empty-state empty-state--chart" id="assetChartEmpty"><p data-zh="完成一次陪练或数据分析后生成。" data-en="Complete practice or a data analysis to build this chart.">完成一次陪练或数据分析后生成。</p></div></div>
+        </article>
+        <article class="glass-card span-12 reveal" style="--i:4">
+          <div class="card-head"><div><span class="kicker" data-zh="资产堆栈" data-en="Asset stacks">资产堆栈</span><h2 data-zh="按主题收拢成果" data-en="Outputs grouped by context">按主题收拢成果</h2></div><input class="search-input" id="assetSearch" placeholder="搜索成果、场景或标题"></div>
+          <div class="asset-list" id="assetList"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Evidence Court overlay -->
+  <div class="game-overlay" id="evidenceOverlay" hidden>
+    <div class="game-scrim" data-close-game></div>
+    <section class="evidence-shell" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+      <button class="icon-close" type="button" data-close-game aria-label="Close"><svg><use href="#icon-close"></use></svg></button>
+      <div class="evidence-head">
+        <div><span class="kicker" id="evidenceDomain">Evidence Court</span><h2 id="evidenceTitle">—</h2><p id="evidenceContext"></p></div>
+        <div class="evidence-focus"><span data-zh="专注值" data-en="Focus">专注值</span><strong id="evidenceFocus">3</strong></div>
+      </div>
+      <div class="evidence-runbar" id="evidenceRunbar">
+        <div class="evidence-round">
+          <span data-zh="调查进度" data-en="Case progress">调查进度</span>
+          <strong id="evidenceRound">1 / 3</strong>
+        </div>
+        <div class="evidence-progress" id="evidenceProgress" aria-label="本局调查进度"></div>
+        <div class="evidence-scoreboard">
+          <div><span data-zh="得分" data-en="Score">得分</span><strong id="evidenceScore">000</strong></div>
+          <div><span data-zh="连击" data-en="Streak">连击</span><strong id="evidenceStreak">×0</strong></div>
+        </div>
+      </div>
+      <div class="claim-card"><span data-zh="对方主张" data-en="The claim">对方主张</span><blockquote id="evidenceClaim"></blockquote></div>
+      <div class="evidence-board-head">
+        <span data-zh="关键证据板" data-en="Evidence board">关键证据板</span>
+        <small id="evidenceBoardHint" data-zh="选出最能改变判断的一条线索" data-en="Choose the clue that most changes the decision">选出最能改变判断的一条线索</small>
+      </div>
+      <div class="evidence-cards" id="evidenceCards" role="group" aria-label="证据线索"></div>
+      <div class="game-result" id="evidenceResult" role="status" aria-live="polite" hidden></div>
+      <div class="button-row game-actions">
+        <button class="btn btn-primary" id="submitEvidenceButton" type="button" data-zh="出示证据" data-en="Present evidence">出示证据</button>
+        <button class="btn btn-secondary" id="nextEvidenceButton" type="button" data-zh="进入下一关" data-en="Next case" hidden>进入下一关</button>
+      </div>
+      <section class="evidence-summary" id="evidenceSummary" hidden>
+        <span class="evidence-summary-kicker" data-zh="本局调查完成" data-en="Investigation complete">本局调查完成</span>
+        <h3 id="evidenceSummaryTitle">—</h3>
+        <p id="evidenceSummaryText"></p>
+        <div class="evidence-summary-stats">
+          <article><span data-zh="本局得分" data-en="Final score">本局得分</span><strong id="evidenceSummaryScore">0</strong></article>
+          <article><span data-zh="正确判断" data-en="Correct calls">正确判断</span><strong id="evidenceSummaryHits">0 / 3</strong></article>
+          <article><span data-zh="最高连击" data-en="Best streak">最高连击</span><strong id="evidenceSummaryStreak">×0</strong></article>
+        </div>
+        <button class="btn btn-primary" id="restartEvidenceButton" type="button" data-zh="再来一局" data-en="Play another set">再来一局</button>
+      </section>
+    </section>
+  </div>
+
+  <!-- Auth -->
+  <div class="modal" id="authModal" hidden>
+    <div class="modal__scrim" data-close-auth></div>
+    <section class="modal__sheet auth-sheet auth-sheet--split" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="icon-close" type="button" data-close-auth aria-label="Close"><svg><use href="#icon-close"></use></svg></button>
+      <div class="auth-visual">
+        <img class="auth-visual-image" src="/static/brand/mindpile-login-keyvisual.svg" alt="MindPile 个人记忆智能工作台">
+      </div>
+      <div class="auth-panel">
+        <header class="auth-panel__head">
+          <span class="auth-panel__mark"><svg aria-hidden="true"><use href="#icon-spark"></use></svg></span>
+          <h2 id="authTitle" data-zh="登录 MindPile" data-en="Sign in to MindPile">登录 MindPile</h2>
+        </header>
+        <div class="segmented auth-tabs" role="tablist" aria-label="Account access"><button class="is-active" type="button" role="tab" aria-selected="true" data-auth-tab="login" data-zh="登录" data-en="Sign in">登录</button><button type="button" role="tab" aria-selected="false" data-auth-tab="register" data-zh="注册" data-en="Register">注册</button></div>
+        <form id="authForm" class="form-stack auth-form">
+          <label><span data-zh="账号" data-en="Account">账号</span><input class="text-input" id="authUsername" autocomplete="username" required></label>
+          <label><span data-zh="密码" data-en="Password">密码</span><input class="text-input" id="authPassword" type="password" autocomplete="current-password" minlength="8" required></label>
+          <label id="authPasswordConfirmField" hidden><span data-zh="确认密码" data-en="Confirm password">确认密码</span><input class="text-input" id="authPasswordConfirm" type="password" autocomplete="new-password" minlength="8"></label>
+          <div class="auth-captcha" id="authCaptchaField" hidden>
+            <label><span data-zh="验证码" data-en="Verification">验证码</span><input class="text-input" id="authCaptchaAnswer" inputmode="numeric" autocomplete="off"></label>
+            <button id="refreshCaptchaButton" type="button" aria-label="刷新验证码"><span id="authCaptchaQuestion">—</span><svg aria-hidden="true"><use href="#icon-spark"></use></svg></button>
+          </div>
+          <p class="form-error" id="authError" role="alert"></p>
+          <button class="btn btn-primary btn-full" id="authSubmitButton" type="submit" data-zh="登录" data-en="Sign in">登录</button>
+        </form>
+        <button class="auth-later" id="authLaterButton" type="button" data-zh="稍后登录" data-en="Continue later">稍后登录</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Profile editor -->
+  <div class="modal" id="profileModal" hidden>
+    <div class="modal__scrim" data-close-profile></div>
+    <section class="modal__sheet" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+      <button class="icon-close" type="button" data-close-profile aria-label="Close"><svg><use href="#icon-close"></use></svg></button>
+      <p class="eyebrow"><span></span><span data-zh="个性化依据" data-en="Personalization">个性化依据</span></p>
+      <h2 id="profileTitle" data-zh="记忆与偏好" data-en="Memory & preferences">记忆与偏好</h2>
+      <form id="profileForm" class="form-stack">
+        <div class="profile-avatar-editor">
+          <span class="profile-avatar profile-avatar--editor" id="profileAvatarPreview">G</span>
+          <div>
+            <strong id="profilePersonalId">MP-GUEST</strong>
+            <span data-zh="本地头像" data-en="Local avatar">本地头像</span>
+            <div class="profile-avatar-actions">
+              <button class="btn btn-secondary" id="chooseAvatarButton" type="button" data-zh="选择图片" data-en="Choose image">选择图片</button>
+              <button class="text-btn" id="removeAvatarButton" type="button" data-zh="移除" data-en="Remove">移除</button>
+            </div>
+          </div>
+          <input id="avatarFileInput" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+        </div>
+        <div class="profile-form-grid">
+          <label><span data-zh="称呼" data-en="Display name">称呼</span><input class="text-input" id="profileDisplayName"></label>
+          <label><span data-zh="职业" data-en="Profession">职业</span><input class="text-input" id="profileProfession"></label>
+          <label><span data-zh="行业" data-en="Industry">行业</span><input class="text-input" id="profileIndustry"></label>
+          <label><span data-zh="阶段" data-en="Career stage">阶段</span><input class="text-input" id="profileCareerStage" placeholder="学生 / 初级 / 中级 / 管理"></label>
+          <label class="profile-form-wide"><span data-zh="当前目标" data-en="Current goal">当前目标</span><input class="text-input" id="profileFocusGoal"></label>
+          <label class="profile-form-wide"><span data-zh="关注领域" data-en="Interests">关注领域</span><input class="text-input" id="profileInterests" placeholder="记忆系统、用户体验、组织行为"></label>
+        </div>
+        <div class="preference-grid">
+          <label><span data-zh="练习偏好" data-en="Practice focus">练习偏好</span><select class="text-input" id="profilePracticePreference"><option value="">自动匹配</option><option value="interview">技术面试</option><option value="defense">学术答辩</option><option value="workplace">职场沟通</option><option value="relationship">关系沟通</option></select></label>
+          <label><span data-zh="研究偏好" data-en="Research focus">研究偏好</span><select class="text-input" id="profileResearchPreference"><option value="mechanism">机制解释</option><option value="evidence">证据一致性</option><option value="method">方法比较</option><option value="application">应用转化</option></select></label>
+          <label><span data-zh="数据偏好" data-en="Data focus">数据偏好</span><select class="text-input" id="profileDataPreference"><option value="compare">分组对比</option><option value="trend">趋势变化</option><option value="anomaly">异常定位</option><option value="causal">关系验证</option></select></label>
+          <label><span data-zh="记忆节奏" data-en="Memory pace">记忆节奏</span><select class="text-input" id="profileMemoryPreference"><option value="balanced">均衡巩固</option><option value="challenge">高压挑战</option><option value="spaced">间隔复习</option></select></label>
+          <label><span data-zh="主动提醒" data-en="Proactive guidance">主动提醒</span><select class="text-input" id="profileProactivityPreference"><option value="balanced">均衡主动</option><option value="active">积极主动</option><option value="quiet">仅在重要时</option></select></label>
+        </div>
+        <p class="form-error" id="profileError" role="alert"></p>
+        <button class="btn btn-primary btn-full" type="submit" data-zh="保存记忆与偏好" data-en="Save memory & preferences">保存记忆与偏好</button>
+      </form>
+    </section>
+  </div>
+
+  <button class="memory-pet-dock" id="memoryPetButton" type="button" aria-label="打开 Pilo 陪护">
+    <img src="/static/brand/pilo-memory-pet.svg" alt="">
+    <span>Pilo</span>
+    <i aria-hidden="true"></i>
+    <b class="memory-pet-badge" id="memoryPetInsightBadge" hidden>0</b>
+  </button>
+
+  <div class="memory-pet-overlay" id="memoryPetOverlay" hidden>
+    <div class="memory-pet-scrim" data-close-memory-pet></div>
+    <section class="memory-pet-panel" role="dialog" aria-modal="true" aria-labelledby="memoryPetTitle">
+      <aside class="pilo-conversation-sidebar" id="piloConversationSidebar" aria-label="Pilo 对话">
+        <header class="pilo-sidebar-head">
+          <strong data-zh="对话" data-en="Conversations">对话</strong>
+          <div>
+            <button type="button" id="newPiloThreadButton" aria-label="新建对话" title="新建对话">
+              <svg aria-hidden="true"><use href="#icon-plus"></use></svg>
+            </button>
+            <button type="button" id="closePiloSidebarButton" aria-label="关闭对话列表" title="关闭对话列表">
+              <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+            </button>
+          </div>
+        </header>
+        <label class="pilo-thread-search">
+          <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+          <input id="piloThreadSearchInput" type="search" autocomplete="off" placeholder="搜索对话或消息">
+        </label>
+        <div class="pilo-thread-search-results" id="piloThreadSearchResults" hidden></div>
+        <nav class="pilo-thread-list" id="piloThreadList" aria-label="历史对话"></nav>
+      </aside>
+      <div class="pilo-chat-column">
+        <button class="memory-pet-thread-toggle" id="piloThreadToggleButton" type="button" aria-label="打开对话列表" aria-pressed="false">
+          <svg aria-hidden="true"><use href="#icon-chat"></use></svg>
+        </button>
+        <button class="memory-pet-maximize" id="memoryPetMaximizeButton" type="button" aria-label="放大记忆助手" aria-pressed="false">
+          <svg aria-hidden="true"><use href="#icon-monitor"></use></svg>
+        </button>
+        <button class="icon-close" type="button" data-close-memory-pet aria-label="Close"><svg><use href="#icon-close"></use></svg></button>
+        <header class="memory-pet-head">
+          <img src="/static/brand/pilo-memory-pet.svg" alt="">
+          <div>
+            <span class="kicker" data-zh="陪护助手" data-en="Companion">陪护助手</span>
+            <h2 id="memoryPetTitle">Pilo · <span data-zh="小忆" data-en="Pilo">小忆</span></h2>
+            <small class="pilo-thread-title" id="piloThreadTitle"></small>
+          </div>
+          <span class="memory-pet-context" id="memoryPetContext">MP-GUEST</span>
+        </header>
+        <div class="memory-chat-log memory-chat-log--pet" id="petAssistantLog" data-assistant-log="pet" aria-live="polite"></div>
+        <div class="data-assistant-context" data-assistant-context="pet" hidden></div>
+        <form class="memory-chat-form memory-chat-form--pet" data-assistant-form="pet">
+          <label class="sr-only" for="petAssistantInput" data-zh="询问小忆" data-en="Ask Pilo">询问小忆</label>
+          <textarea id="petAssistantInput" data-assistant-input rows="2" placeholder="问记忆、偏好、下一步，或让我打开一个模块。"></textarea>
+          <button type="submit" aria-label="发送"><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+        </form>
+        <div class="memory-pet-foot">
+          <span id="petAssistantState"><i></i><span data-zh="本地记忆内核运行中" data-en="Local memory core active">本地记忆内核运行中</span></span>
+          <button type="button" id="petOpenMemoryButton" data-zh="查看记忆中枢" data-en="Open memory core">查看记忆中枢</button>
+        </div>
+      </div>
+      <button class="memory-pet-resize" id="memoryPetResizeHandle" type="button" aria-label="拖动调整记忆助手窗口大小"></button>
+    </section>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <svg class="icon-sprite" aria-hidden="true">
+    <symbol id="icon-today" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M7.5 3v4M16.5 3v4M3.5 9h17M8 13h3M8 16.5h7"/></symbol>
+    <symbol id="icon-practice" viewBox="0 0 24 24"><path d="M4 18.5c3-6.5 6.5-10 13-13"/><path d="m15 4 5 5-6 1-1-5 2-1Z"/><path d="m5 13 6 6M4 20h7"/></symbol>
+    <symbol id="icon-data" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-5 3 3 5-7"/><circle cx="7" cy="15" r="1"/><circle cx="11" cy="10" r="1"/><circle cx="14" cy="13" r="1"/><circle cx="19" cy="6" r="1"/></symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5"/><path d="M5 19h14"/></symbol>
+    <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M12 3 3 20h18L12 3Z"/><path d="M12 9v5M12 17h.01"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-edit" viewBox="0 0 24 24"><path d="M4 20h4l11-11-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6-4.4-4.3 6.1-.9L12 3Z"/></symbol>
+    <symbol id="icon-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="icon-plan" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v13H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M8 2v4M16 2v4M3 9h18"/><path d="m7 14 2 2 5-5"/></symbol>
+    <symbol id="icon-assets" viewBox="0 0 24 24"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></symbol>
+  <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="icon-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M5 15v4h14v-4"/></symbol>
+    <symbol id="icon-mic" viewBox="0 0 24 24"><rect x="8.5" y="3" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 6-5 6 5 6M16 6l5 6-5 6M13.5 4l-3 16"/></symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-5 3 3 5-7"/></symbol>
+    <symbol id="icon-handshake" viewBox="0 0 24 24"><path d="m3 11 4-4 5 4 5-4 4 4-5 5-4-3-4 3-5-5Z"/><path d="m8 17 4 3 4-3"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 2.8 20 6v5c0 5.2-3.4 8.5-8 10.2C7.4 19.5 4 16.2 4 11V6l8-3.2Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 4.5h6a3 3 0 0 1 3 3V20a3 3 0 0 0-3-3H4V4.5Z"/><path d="M20 4.5h-6a3 3 0 0 0-3 3V20a3 3 0 0 1 3-3h6V4.5Z"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-5 4v-15Z"/><path d="M8 10h1M11.5 10h1M15 10h1"/></symbol>
+    <symbol id="icon-music-note" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><ellipse cx="6.5" cy="18" rx="3" ry="2.4"/><ellipse cx="16.5" cy="16" rx="3" ry="2.4"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V8a4 4 0 0 1 8 0v2"/></symbol>
+  </svg>
+</body>
+</html>
